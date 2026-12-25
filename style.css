@@ -1,5 +1,8 @@
-header{
+header h1{
   text-align: center;
   background-color: #0b6fbf;
-  color: white  
+  color: white;
+  width: 100vw;
+  height: 12vh
+  
 }
