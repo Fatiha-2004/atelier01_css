@@ -40,7 +40,13 @@ section {
   unicode-bidi: bidi-override;
   background-color: #fff8e6;
   color: #c67b00;
-  border-radius: 1vmax;
-  
+  border-radius: 1vmax; 
+}
+footer p{
+  background-color: #0b6fbf;
+  color: white;
+  width: 100vw;
+  height: 10vh;
+  border-radius: 10px;
 }
 
