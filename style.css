@@ -16,3 +16,11 @@ section {
   height: 40vh;
   border-radius: 2vmin;
 }
+.S1{
+  width: 80vmin;
+  height: 15vh;
+  border-radius: 1.5vmin;
+  background-color: #e6f2ff;
+  color: #0b6fbf;
+  text-align: left;
+}
