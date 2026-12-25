@@ -9,5 +9,10 @@ header{
 section {
   background-color: #ffffff;
   color: #0b6fbf;
+}
+.hero{
   font-size: clamp(1rem, 1.5vw, 1.8rem);
+  width: 90vw;
+  height: 40vh;
+  border-radius: 2vmin;
 }
