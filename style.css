@@ -9,4 +9,5 @@ header{
 section {
   background-color: #ffffff;
   color: #0b6fbf;
+  font-size: clamp(1rem, 1.5vw, 1.8rem);
 }
