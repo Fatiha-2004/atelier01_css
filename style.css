@@ -47,6 +47,7 @@ footer p{
   color: white;
   width: 100vw;
   height: 10vh;
-  border-radius: 10px;
+  border-radius: 1vmin;
+  text-align: center
 }
 
