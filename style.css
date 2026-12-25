@@ -35,4 +35,12 @@ section {
   color: #0b6fbf;
   text-align: left;
 }
+.rtl-demo{
+  direction: rtl;
+  unicode-bidi: bidi-override;
+  background-color: #fff8e6;
+  color: #c67b00;
+  border-radius: 1vmax;
+  
+}
 
