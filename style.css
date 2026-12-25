@@ -6,3 +6,7 @@ header{
   height: 12vh; 
   border-radius: 1vmin;
 }
+section {
+  background-color: #ffffff;
+  color: #0b6fbf;
+}
